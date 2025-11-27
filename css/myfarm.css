@@ -1,0 +1,135 @@
+:root {
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --card: #ffffff;
+  --accent: #22c55e;
+  --text: #0f172a;
+  --muted: #4b5563;
+  --border: rgba(15,23,42,0.08);
+  --radius: 14px;
+  --font: "Manrope", "Segoe UI", sans-serif;
+}
+
+/* CSS for adding/editing farm */
+.cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: max-content;
+  margin: 40px auto;
+  padding: 20px;
+  width: 96%;
+}
+
+#right {
+  background-color: var(--card);
+  max-width: 100%;
+  width: 100%;
+  padding: 26px;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 28px rgba(15,23,42,0.12);
+  border: 1px solid var(--border);
+}
+
+#right h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+}
+
+#right label,
+.far {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--muted);
+}
+
+#right input[type="text"],
+#right select{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--text);
+}
+
+#right input[type="submit"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--accent);
+  color: #0f172a;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+#right input[type="submit"]:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+#right input[type="hidden"] {
+  display: none;
+}
+
+#right a {
+  display: inline-flex;
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 12px 18px;
+  font-size: 14px;
+  background: transparent;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+#right a:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.actions-inline {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.actions-inline input[type="submit"],
+.actions-inline a {
+  flex: 1 0 150px;
+  min-width: 150px;
+  text-align: center;
+}
+
+.ghost-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.ghost-btn:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  width: 100%;
+  color: var(--text);
+  font-size: 16px;
+  background: #ffffff;
+}

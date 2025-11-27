@@ -1,0 +1,69 @@
+:root {
+    --admin-bg: #f5f7fb;
+    --admin-card: #ffffff;
+    --admin-accent: #22c55e;
+    --admin-text: #0f172a;
+    --admin-border: rgba(15,23,42,0.08);
+    --admin-font: "Manrope","Segoe UI",sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--admin-font);
+}
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.96);
+    padding: 10px 24px;
+    border-bottom: 1px solid var(--admin-border);
+    box-shadow: 0 8px 22px rgba(15,23,42,0.08);
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+    margin-left: 6px;
+}
+
+.nav__links img{
+    height: 35px;
+    padding-left: 30%; 
+}
+
+p{
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--admin-text);
+    letter-spacing: 0.3px;
+}
+
+.adm-header a {
+    text-decoration: none;
+    color: #0f172a;
+    background-color: var(--admin-accent);
+    padding: 10px 14px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+.adm-header a:hover{
+    transform: translateY(-1px);
+    opacity: 0.9;
+}

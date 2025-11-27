@@ -1,0 +1,246 @@
+:root {
+  --bg: #f5f7fb;
+  --panel: rgba(255, 255, 255, 0.92);
+  --accent: #22c55e;
+  --accent-2: #0ea5e9;
+  --text: #0f172a;
+  --muted: #4b5563;
+  --card: #ffffff;
+  --border: rgba(15,23,42,0.08);
+  --radius: 16px;
+  --font: "Manrope", "Segoe UI", sans-serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:var(--font);}
+
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle at 20% 20%, rgba(34,197,94,0.14), transparent 32%), radial-gradient(circle at 80% 0%, rgba(14,165,233,0.2), transparent 34%), linear-gradient(145deg, #f8fbff, #eef2ff);
+    position: relative;
+    overflow: hidden;
+}
+nav{
+    display: flex;
+    padding: 24px 8%;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(255,255,255,0.92);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(15,23,42,0.1);
+}
+nav img{
+    width: 110px;
+    height: 80px;
+}
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul{
+  list-style: none;
+}
+.nav-links ul li{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+.nav-links ul li a{
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+.nav-links ul li:hover{
+    background: #e2e8f0;
+    transform: translateY(-1px);
+}
+
+.text-box{
+    width: 90%;
+    max-width: 1040px;
+    color: var(--text);
+    position: relative;
+    margin: 90px auto 40px;
+    text-align: center;
+    padding: 28px;
+}
+.text-box h1{
+    font-size: clamp(34px, 4vw, 56px);
+    color: var(--text);
+    letter-spacing: 0.5px;
+}
+.text-box p{
+    margin: 14px 0 26px;
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+.l-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #0f172a;
+    border: none;
+    padding: 14px 20px;
+    font-size: 14px;
+    background: var(--accent);
+    border-radius: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 12px 24px rgba(34,197,94,0.22);
+    transition: transform 0.12s ease, opacity 0.15s ease;
+}
+.l-btn:hover{
+    transform: translateY(-1px);
+    opacity: 0.92;
+}
+
+/* CSS for about us */
+.about-us{
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+    padding: 40px 0;
+}
+h1{
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text);
+}
+p{
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+    padding: 10px;
+}
+.row{
+    margin-top: 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 18px;
+}
+.about-col{
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    box-sizing: border-box;
+    transition: 0.25s ease;
+    border: 1px solid var(--border);
+    box-shadow: 0 16px 30px rgba(15,23,42,0.12);
+}
+.about-col:hover{
+    transform: translateY(-4px);
+    border-color: rgba(14,165,233,0.35);
+}
+.about-col h3{
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.faq{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    padding: 60px 0;
+}
+.faq-col{
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    box-shadow: 0 16px 30px rgba(15,23,42,0.12);
+    color: var(--text);
+}
+
+/* CSS for Contact US */
+.con{
+    margin: 80px auto;
+    width: 90%;
+    background: linear-gradient(135deg, rgba(34,197,94,0.12), rgba(14,165,233,0.14));
+    border-radius: 16px;
+    text-align: center;
+    padding: 60px 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 26px rgba(15,23,42,0.12);
+}
+.con h1{
+    color: var(--text);
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+/* footer */
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+    background-color: #eef2ff;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+.footer h4{
+    margin-bottom: 12px;
+    margin-top: 10px;
+    font-weight: 700; 
+    color: var(--text);
+}
+
+/* CSS for aboutus page */
+.sub-header{
+    height: 50vh;
+    width: 100%;
+    background: linear-gradient(145deg, #f8fbff, #e9f3ff);
+    text-align: center;
+    color: var(--text);
+    display: grid;
+    place-items: center;
+}
+
+.sub-header h1{
+    margin-top: 0;
+}
+
+.abt-us{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.abt-col{
+        flex-basis: 48%;
+        padding: 30px 12px;
+}
+.abt-col img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+.abt-col h1{
+    padding-top: 0;
+    color: var(--text);
+}
+
+.abt-col p{
+    padding: 15px 0 25px;
+}
+
+.r-btn{
+    border: 1px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+}
+
+.r-btn:hover{
+    color: #0f172a;
+    background: var(--accent);
+}
